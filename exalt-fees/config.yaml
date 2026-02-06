@@ -1,0 +1,12 @@
+# Keywords to filter transactions
+# Transactions matching any of these keywords (case-insensitive) in their
+# label, note, or reference fields will be included in the report.
+keywords:
+  - "Scrapingbee"
+  - "Zenrows"
+  - "Scaleway"
+  - "AWS"
+  - "Mailgun"
+  - "JetAdmin"
+  - "Airtable"
+  - "Zyte"

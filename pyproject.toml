@@ -1,0 +1,34 @@
+[project]
+name = "pageindex-benchmark"
+version = "0.1.0"
+description = "Vectorless RAG benchmark: PageIndex vs vector RAG on LegalBench-RAG."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Arthur Renaud" }]
+
+dependencies = [
+    "openai>=1.50.0",
+    "python-dotenv>=1.0.1",
+    "pymupdf>=1.24.0",
+    "pandas>=2.2.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.0",
+    "rich>=13.7.0",
+    "tqdm>=4.66.0",
+    # PageIndex is installed from source; pin the commit for reproducibility.
+    "pageindex @ git+https://github.com/VectifyAI/PageIndex@main",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter>=1.0.0",
+    "ipykernel>=6.29.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
